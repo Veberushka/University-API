@@ -1,0 +1,10 @@
+fastapi[all]
+requests
+pydantic==2.10.0
+alembic 
+asyncpg 
+sqlalchemy 
+pydantic
+pydantic-settings
+pytest
+pytest-asyncio

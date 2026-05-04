@@ -1,0 +1,30 @@
+@"
+# Виртуальное окружение
+.venv/
+venv/
+
+# Кэш Python
+__pycache__/
+*.pyc
+*.pyo
+
+#Файлы с прошлым кодом, нужно для памяти
+Пережиток прошлого/
+
+# Файлы с данными
+students.json
+
+# Настройки IDE
+.vscode/
+.idea/
+
+# Временные файлы
+*.log
+*.tmp
+"@ | Out-File -FilePath .gitignore -Encoding utf8
+
+# Конфиденциальные данные
+.env
+*.env.local
+
+docker-compose.yml
